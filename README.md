@@ -1,9 +1,9 @@
 ```markdown
 # An Explainable Data Science Approach for Automated Misinformation Detection and Feature-Bias Analysis
 
-[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/)
-[![Scikit-Learn](https://img.shields.io/badge/scikit--learn-1.2+-orange.svg)](https://scikit-learn.org/)
-[![XAI-SHAP-LIME](https://img.shields.io/badge/XAI-SHAP%20%7C%20LIME-green.svg)](https://shap.readthedocs.io/)
+![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1.2%2B-orange)
+![XAI SHAP LIME](https://img.shields.io/badge/XAI-SHAP%20%7C%20LIME-green)
 
 This repository contains the complete implementation, experimental pipelines, Explainable AI (XAI) diagnostics, and demographic fairness auditing framework for automated fake news detection across both long-form news articles and political micro-claims.
 
@@ -126,7 +126,7 @@ flowchart TD
 ### 1. Clone the Repository
 
 ```bash
-git clone [https://github.com/afreen723/explainable-bias-nlp.git](https://github.com/afreen723/explainable-bias-nlp.git)
+git clone https://github.com/YOUR_USERNAME/explainable-bias-nlp.git
 cd explainable-bias-nlp
 
 ```
@@ -175,4 +175,3 @@ model.fit(X_combined, y_train)
 
 ```
 
-```
