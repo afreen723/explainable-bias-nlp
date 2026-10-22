@@ -1,5 +1,3 @@
-Here is your complete, updated `README.md` configured specifically for the **`explainable-bias-nlp`** repository name, including the visual Mermaid architecture diagram and updated clone links:
-
 ```markdown
 # An Explainable Data Science Approach for Automated Misinformation Detection and Feature-Bias Analysis
 
