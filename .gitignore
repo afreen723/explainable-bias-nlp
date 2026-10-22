@@ -1,0 +1,13 @@
+# Python environment
+env/
+venv/
+.venv/
+
+# Exclude heavy dataset files from Git
+data/raw/
+*.csv
+*.tsv
+
+# Checkpoints
+.ipynb_checkpoints/
+__pycache__/
