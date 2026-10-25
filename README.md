@@ -1,4 +1,3 @@
-```markdown
 # An Explainable Data Science Approach for Automated Misinformation Detection and Feature-Bias Analysis
 
 ![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue)
@@ -172,6 +171,3 @@ model.fit(X_combined, y_train)
 1. Mogre, A. (2026). Comparative Analysis of Classical Machine Learning Algorithms on Short vs. Long Form News Corpora. *American Journal of Student Research*, 14(2), 112–125.
 2. Siwek, M., et al. (2026). Post-Hoc Explainability in Deep Recurrent Architectures for Natural Language Processing. *arXiv preprint arXiv:2601.08921*.
 3. Bashaddadh, O., et al. (2025). Deep Learning Architectures for Misinformation Detection: A Comprehensive Survey of 90 Benchmarks. *IEEE Access*, 13, 10420–10438.
-
-```
-
